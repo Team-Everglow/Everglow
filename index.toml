@@ -126,7 +126,7 @@ hash = "a860446ff53f57cb1b0e4d48c7f50427ad843117fd682f9afa54201d8d47c517"
 
 [[files]]
 file = "kubejs/server_scripts/bed_recipes.js"
-hash = "9fa891900b350ac591a41bf0b840c41b13d6338cc20f7f397e59c335b3d08f37"
+hash = "813425ebfd1eafb68ad41fe9b59d4f6924acd4384df6a6decf54011af89d4239"
 
 [[files]]
 file = "kubejs/server_scripts/cheese_substitutes.js"
@@ -134,7 +134,7 @@ hash = "a3c4ef5bac71c6baa71a2ccf5cb276f51b3c86d8ba2506484eeadce8bd707bea"
 
 [[files]]
 file = "kubejs/server_scripts/fd_addons_recipes.js"
-hash = "cd9c1c19c6c6859a4da11295394c9c33b79f01cb5c285edb6c9f190b4783173f"
+hash = "8e4cfd2536d674a82945b3228fe7536755751d139a643867a09754fc7854019b"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
