@@ -134,7 +134,7 @@ hash = "a3c4ef5bac71c6baa71a2ccf5cb276f51b3c86d8ba2506484eeadce8bd707bea"
 
 [[files]]
 file = "kubejs/server_scripts/fd_addons_recipes.js"
-hash = "8e4cfd2536d674a82945b3228fe7536755751d139a643867a09754fc7854019b"
+hash = "7aef6eb906654b559d30fc573d07dee0f565b00b570883ecab95dd739a935829"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
