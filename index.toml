@@ -443,11 +443,6 @@ hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
 metafile = true
 
 [[files]]
-file = "mods/farmers-respite.pw.toml"
-hash = "dbf9faeb328cdb0cb7a41a8c9c238c59ea9c70e7683c5bfc55b783ad80e85a39"
-metafile = true
-
-[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
 metafile = true
@@ -630,11 +625,6 @@ metafile = true
 [[files]]
 file = "mods/my-nethers-delight.pw.toml"
 hash = "250e7da18fa48c84c4dd0d663ffb66d3c3d57865c96e1cc6f14c0b901bc2a571"
-metafile = true
-
-[[files]]
-file = "mods/natural-temperature.pw.toml"
-hash = "0f8fb25d99a31e5c8e6d329cd8a3d3573e74d700361d130142f873f126a95f56"
 metafile = true
 
 [[files]]
