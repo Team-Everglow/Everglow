@@ -9,6 +9,10 @@ file = "config/chloride-client.json"
 hash = "60fd6a58d54d9fe2be3de5b64a52489b4f60c716e022aca0868a6593124a2982"
 
 [[files]]
+file = "config/domestication-innovation.toml"
+hash = "13a5736de87f5a4b61bb650fa0271c829154cfab0f4edd3c7710bcb877f73338"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "35016a29b56ae3c3bd454034d79435ba687b45493a6bfaf20086a76ad5134246"
 
@@ -341,6 +345,11 @@ metafile = true
 [[files]]
 file = "mods/corpse.pw.toml"
 hash = "2fba2317a375669ccb1376525d4d4e0d1903cc5dc44fc70dce1d0e3dbb6aacb1"
+metafile = true
+
+[[files]]
+file = "mods/crabbers-delight.pw.toml"
+hash = "59c7de0f1641a8f441fcb29e960f2e57490f30f02d7818778381d3f4488e3fec"
 metafile = true
 
 [[files]]
