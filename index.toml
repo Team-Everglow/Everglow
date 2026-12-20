@@ -9,16 +9,20 @@ file = "config/chloride-client.json"
 hash = "60fd6a58d54d9fe2be3de5b64a52489b4f60c716e022aca0868a6593124a2982"
 
 [[files]]
+file = "config/domestication-innovation.toml"
+hash = "13a5736de87f5a4b61bb650fa0271c829154cfab0f4edd3c7710bcb877f73338"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "35016a29b56ae3c3bd454034d79435ba687b45493a6bfaf20086a76ad5134246"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
-hash = "e5f8f5743c23e6c1e569070d720f91e66495e8da03550a0d37d9a07c6d543014"
+hash = "13a11f20b305f6f975ebc35802d87c7bf22a04dc79464e41089823603b76a227"
 
 [[files]]
 file = "config/farmersdelight-common.toml"
-hash = "d772718d9f190247a371b2adbff9abeaaf1513a2e3b6e79a1b52e259a891d356"
+hash = "b9245c311a4d653e8583cda77cf87a7c5256db9f27d9d338d8e7a1d152118a11"
 
 [[files]]
 file = "config/forgery/features.ini"
@@ -26,7 +30,7 @@ hash = "756866e9e541624caa6840a7467249f85113d4df2a4cbcc0483d343dd8c08b98"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "cf894a425a885137568f4fbe4332e5eb0e38dab5bd1e2627aef3a5e7ff798d6a"
+hash = "91519d3ec89a2fbb3eac831bb4ea6df69955826f6ad630cfd6735d842536d427"
 
 [[files]]
 file = "config/map_atlases-common.toml"
@@ -94,7 +98,7 @@ metafile = true
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "d9aaa7b3743195f824f58b8a0e08eba34d94d26b65a808d617c8e18f3fbe13f2"
+hash = "a33759f99d4398462370e7387f4d1e455de7733ff159f1fe955898526ab3c694"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -106,7 +110,7 @@ hash = "e8cbbd0f140fd2e34a928f254ca6b448c9866917a42514434347f2bd90606fa8"
 
 [[files]]
 file = "kubejs/README.txt"
-hash = "050df4dac58ebda30a898e6c65e91cc4f4e15bcd7c2a19b58ab1c05082e36556"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/bedframe.png"
@@ -114,19 +118,19 @@ hash = "42b4da8f8a7dab7876faa0935c8ff9a2f671c8adaa5a6e0607a9d705ba8da5c6"
 
 [[files]]
 file = "kubejs/client_scripts/example.js"
-hash = "c7dca50ca8a08c8ff35fc52c133cdf3563f9faa283db67dfaf17e7569929060f"
+hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
 
 [[files]]
 file = "kubejs/config/client.properties"
-hash = "af35569fd1747f3e6bb048568651732d1649eb7e53e9d0a5d4e59f14f97fa9f9"
+hash = "18aecc2a4f25cfcefb05bf6b3bc81f03641c46006461ea19b9be0417c2d36d29"
 
 [[files]]
 file = "kubejs/config/common.properties"
-hash = "14f796d10027ee1e6da08cd6aa64e6aabd4fccb088006f69996ce33c27b36aeb"
+hash = "a860446ff53f57cb1b0e4d48c7f50427ad843117fd682f9afa54201d8d47c517"
 
 [[files]]
 file = "kubejs/server_scripts/bed_recipes.js"
-hash = "9fa891900b350ac591a41bf0b840c41b13d6338cc20f7f397e59c335b3d08f37"
+hash = "813425ebfd1eafb68ad41fe9b59d4f6924acd4384df6a6decf54011af89d4239"
 
 [[files]]
 file = "kubejs/server_scripts/cheese_substitutes.js"
@@ -134,11 +138,11 @@ hash = "a3c4ef5bac71c6baa71a2ccf5cb276f51b3c86d8ba2506484eeadce8bd707bea"
 
 [[files]]
 file = "kubejs/server_scripts/fd_addons_recipes.js"
-hash = "21262e5d2e4a51bd884aefd01370bdc56fa67aa156998ffb5985d3a1a6a1175c"
+hash = "7aef6eb906654b559d30fc573d07dee0f565b00b570883ecab95dd739a935829"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
-hash = "85f40a37d0ca64308dbea2680b292369a8219c1539d614c1ccff23c773fc574f"
+hash = "17105a2b0a8cb92ea1817981a92182e6b9ff5af20922d16eb2ae75689b24ef3e"
 
 [[files]]
 file = "kubejs/server_scripts/rope_uses.js"
@@ -158,7 +162,7 @@ hash = "ca92ec2ce31fce60916797ae65e4bf880c028e61656de4e874bb467982a8509f"
 
 [[files]]
 file = "kubejs/startup_scripts/bedframe_item_registry.js"
-hash = "2b34e6f443966e61001fb8b6ae4178ef6c2e2a00d8630ca51f302f3b5a0eb924"
+hash = "3f0a68432e3e9c0ba17cfc7739e8d977682290a799c7ca1914032b9bf67baa49"
 
 [[files]]
 file = "licenses/Forgery"
@@ -344,13 +348,18 @@ hash = "2fba2317a375669ccb1376525d4d4e0d1903cc5dc44fc70dce1d0e3dbb6aacb1"
 metafile = true
 
 [[files]]
+file = "mods/crabbers-delight.pw.toml"
+hash = "59c7de0f1641a8f441fcb29e960f2e57490f30f02d7818778381d3f4488e3fec"
+metafile = true
+
+[[files]]
 file = "mods/cut-through.pw.toml"
 hash = "b64e0bcd7299d5f773d7e7937d141c1c55803a3077de6f242db972853b11990b"
 metafile = true
 
 [[files]]
 file = "mods/delightful.pw.toml"
-hash = "c79e3a922498c4dbbecfa90c81534faf102ca9285bea9f10aef43b5994780739"
+hash = "62036383b574be8e271fb98cdd17aef1253542b694c5fee3805458b924db62b3"
 metafile = true
 
 [[files]]
@@ -385,7 +394,7 @@ metafile = true
 
 [[files]]
 file = "mods/enders-delight.pw.toml"
-hash = "fa850261b29dc5a7668db0b23c5d23a3f7034097124240289fa7bc805fbc1b5e"
+hash = "de429f6a0092f10fe7fc8464eca8242b8ca6f6a46ea3ea0cc16ddda20386133a"
 metafile = true
 
 [[files]]
@@ -430,7 +439,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "a02b72ee2511b1b0c34df97c841b4fe1e1c7033d0b411328371a426c97fe5d42"
+hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
 metafile = true
 
 [[files]]
@@ -480,7 +489,7 @@ metafile = true
 
 [[files]]
 file = "mods/hearth-and-harvest.pw.toml"
-hash = "30ac065fb7f776badf9032eb21c57dca98b9214b5c8b8db4ea83b296e82444f2"
+hash = "90def33e7e9201ba5fc591515386f67f94a20efa62dc3f52ef6a1f84ceded427"
 metafile = true
 
 [[files]]
@@ -520,7 +529,7 @@ metafile = true
 
 [[files]]
 file = "mods/jadens-nether-expansion-delight.pw.toml"
-hash = "dff9d95296b551552a6aa2d62cf8597562ebc68898d3a2ea4e614687a93ca520"
+hash = "38fd02e19c9175f0b3d25d5ff092e46cd1dad598a39b7003bcad97047c92be66"
 metafile = true
 
 [[files]]
@@ -585,7 +594,7 @@ metafile = true
 
 [[files]]
 file = "mods/miners-delight.pw.toml"
-hash = "67a9681bb1944cb09e596d30905be4ab72f5478b5abaa67a45737a51824ae648"
+hash = "185181696784145e9c815ba1d682f0b95d785d119c1e835708382e5c32843f82"
 metafile = true
 
 [[files]]
@@ -605,7 +614,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-sniffer-flowers.pw.toml"
-hash = "ed27bbe8f156b1c5438f259cb0f4d628430de97493819196d6e7101bd23003ff"
+hash = "55b1837b41bc5d69c6d91989214b1816a1c068adfb50fee77064125d83209eaf"
 metafile = true
 
 [[files]]
@@ -615,7 +624,7 @@ metafile = true
 
 [[files]]
 file = "mods/my-nethers-delight.pw.toml"
-hash = "019b1fc9ddc90219203532bf68538e1f1b2487599c6c9b9a3a074df0abd66b48"
+hash = "250e7da18fa48c84c4dd0d663ffb66d3c3d57865c96e1cc6f14c0b901bc2a571"
 metafile = true
 
 [[files]]
@@ -750,7 +759,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "c7d72b03dbad26ff31f40aa4e655c8876e3b2d2e9676e7096b4c42d57bfbee08"
+hash = "f4770c505339adcf699f86db5aa9828835b95352fb3ee765cd5aa727677af575"
 metafile = true
 
 [[files]]
@@ -835,12 +844,12 @@ metafile = true
 
 [[files]]
 file = "mods/trailtales-delight.pw.toml"
-hash = "f07a1d310efabcb31760078a6ca2a39c0346085bf5fe091c90607a5f15d7db4c"
+hash = "37428205bbf0ca48b9b59ce9a3eb998b02f75f1443b7034887012ca1365b9bfc"
 metafile = true
 
 [[files]]
 file = "mods/ubes-delight.pw.toml"
-hash = "d4d5d4840e16c21b6f85495c1b8b45cfb70d4cac8fe73d3a55b99841dd774ebd"
+hash = "6122d0dd009eab8c26f5c36880c50112f7b5c84d0ae3a025610875fda202ba66"
 metafile = true
 
 [[files]]

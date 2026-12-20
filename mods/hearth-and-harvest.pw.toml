@@ -1,13 +1,13 @@
 name = "Hearth and Harvest"
-filename = "hearthandharvest-1.20.1-1.0.12.jar"
+filename = "hearthandharvest-1.20.1-1.4.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/8EEEXOzj/versions/mMniJIsv/hearthandharvest-1.20.1-1.0.12.jar"
+url = "https://cdn.modrinth.com/data/8EEEXOzj/versions/tYaJ4zXo/hearthandharvest-1.20.1-1.4.3.jar"
 hash-format = "sha512"
-hash = "6e7c0ac69987dfb681ee28b7e2003bab38a2787c422e0d6abfecfeeddabfd37937c601dc3bcf9121063c21e75fc5cb150c056946744dd84f556af941f993fb14"
+hash = "f430a1d9aa2fd28ed3dcb38c6b4e749b3db8aa86a86f5949dc64b2ee077af9bf85ff7f3d567c9b1212cd506932dcc9d146957a4e05cffd1a7d14f7c171351873"
 
 [update]
 [update.modrinth]
 mod-id = "8EEEXOzj"
-version = "mMniJIsv"
+version = "tYaJ4zXo"

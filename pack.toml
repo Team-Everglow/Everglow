@@ -1,12 +1,12 @@
 name = "Everglow"
 author = "OdysseusSSB"
-version = "0.2.4"
+version = "[Dev]"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "60249dadd82c0648f3ecf7436e8960805c8e26e3fef5fc136f85722d5aafa1f9"
+hash = "fc49ee2ec07d852dd8a51f35310aa0e3fce88b0bf910ed33cfb18727502edd8e"
 
 [versions]
 forge = "47.4.20"

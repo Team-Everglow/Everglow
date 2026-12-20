@@ -1,13 +1,13 @@
 name = "More Sniffer Flowers"
-filename = "MoreSnifferFlowers-1.20.1-Forge-6.6.5.jar"
+filename = "MoreSnifferFlowers-1.20.1-Forge-6.7.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DbriYWc8/versions/piNeFXVY/MoreSnifferFlowers-1.20.1-Forge-6.6.5.jar"
+url = "https://cdn.modrinth.com/data/DbriYWc8/versions/maaN7Pr3/MoreSnifferFlowers-1.20.1-Forge-6.7.2.jar"
 hash-format = "sha512"
-hash = "385969741041a4a45f17e638b964a88d891981b3f91dbcca8a4010ed1ac373767c4c8307f5f94a33d4a01f74cb34121826fcd78b1043350b72469460ccde5ae4"
+hash = "a38161b76f648877ecce4dc322dd5dd0b2ebcf2f55dc5d43f9cc1c490591a9fa8f41aee4f82984e563a0519e839db2118bd4deb70ce540b6980b24f22db88d11"
 
 [update]
 [update.modrinth]
 mod-id = "DbriYWc8"
-version = "piNeFXVY"
+version = "maaN7Pr3"

@@ -6,8 +6,6 @@ ServerEvents.recipes(event => {
     'brown', 'green', 'red', 'black'
   ]
  
-  const canvas = 
- 
   colours.forEach(colour => {
     const bed = `minecraft:${colour}_bed`
     const wool = `minecraft:${colour}_wool`

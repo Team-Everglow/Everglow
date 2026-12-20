@@ -1,13 +1,13 @@
 name = "Trail&Tales Delight"
-filename = "trailandtales_delight-1.3-all.jar"
+filename = "[1.3support]trailandtales_delight-2.4-all.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Koee7vhY/versions/9TO0xUXq/trailandtales_delight-1.3-all.jar"
+url = "https://cdn.modrinth.com/data/Koee7vhY/versions/iQKnMv4N/%5B1.3support%5Dtrailandtales_delight-2.4-all.jar"
 hash-format = "sha512"
-hash = "416c90b2d9ee821698bf5ec82b0bd5eafa4820367c8e497b97fc0e2243887b01d9538f0f16795f34a316b4e6c60fb3118c389b2821721acbd5b0a8f10af6aec4"
+hash = "ce0093d557cf9938bf309576a7993839571a1574448bcfbb0956d97a468002d8981d0aa88fdf376c087503618184d342a36cd504a711623ba281ca5f7fe06a94"
 
 [update]
 [update.modrinth]
 mod-id = "Koee7vhY"
-version = "9TO0xUXq"
+version = "iQKnMv4N"
