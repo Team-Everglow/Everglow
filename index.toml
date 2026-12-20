@@ -858,6 +858,11 @@ hash = "909482378bf0ed15645bcbba896daf9e83b7ef4e100bc44d6d3a34090f13578f"
 metafile = true
 
 [[files]]
+file = "mods/variants-and-ventures.pw.toml"
+hash = "8a6ed1eff58a4b01d196877d9d4dabf54e8b8c184bc45efb5767c5ca40831543"
+metafile = true
+
+[[files]]
 file = "mods/vintage-delight.pw.toml"
 hash = "330bdbb9b65aa962d68215ec4a1c72c8cc86ca81c8d3ea1c2adf4ef58871aa8f"
 metafile = true
