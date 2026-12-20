@@ -1,13 +1,13 @@
 name = "Delightful"
-filename = "Delightful-1.20.1-3.7.8.jar"
+filename = "Delightful-1.20.1-3.8.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/JtSnhtNJ/versions/BVRaaYM8/Delightful-1.20.1-3.7.8.jar"
+url = "https://cdn.modrinth.com/data/JtSnhtNJ/versions/HbEQIqIu/Delightful-1.20.1-3.8.1.jar"
 hash-format = "sha512"
-hash = "1574feeb9a0afae91fcb3422b05ef58ca31046f917d1ee8aad4c58cf4ff087674ba35e32c3396b08540f148d56e3e87da32c1920fb92a4d116ab422020391f18"
+hash = "040e79077bd590e5cca6ed2352b55d0c2d982c3823b898a9582f22defb79877e1abf9d69772ef41073c330f11a2ea0d3b9f1ed65c2ee3dff1aec083ac6176312"
 
 [update]
 [update.modrinth]
 mod-id = "JtSnhtNJ"
-version = "BVRaaYM8"
+version = "HbEQIqIu"

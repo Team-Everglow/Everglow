@@ -1,13 +1,13 @@
 name = "Ender's Delight"
-filename = "endersdelight-forge-1.20.1-1.1.3.jar"
+filename = "endersdelight-1.1.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/2uEhdGKt/versions/DCBTCmop/endersdelight-forge-1.20.1-1.1.3.jar"
+url = "https://cdn.modrinth.com/data/2uEhdGKt/versions/Jaf9wxnO/endersdelight-1.1.4.jar"
 hash-format = "sha512"
-hash = "0735b945a67c54b72d5e0654c39c162615f5d68e23439afee2d2a6783cb9277e45c00bce3584fd0d0ee85b606eb96c14b700760d09df796c16ad78766c80334c"
+hash = "554a74f9db3b4496fbb98bee3f456495cecdd9e9471d1f8a0de031dfff928f3903e0a76d9e3cbbc785b315833f23bf8593419d11207eb082c8a195e8fe65ad90"
 
 [update]
 [update.modrinth]
 mod-id = "2uEhdGKt"
-version = "DCBTCmop"
+version = "Jaf9wxnO"
