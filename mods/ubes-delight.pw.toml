@@ -1,13 +1,13 @@
 name = "Ube's Delight"
-filename = "ubesdelight-forge-1.20.1-0.4.11.jar"
+filename = "ubesdelight-forge-1.20.1-0.4.15.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PYjpoAys/versions/4OwiKsvb/ubesdelight-forge-1.20.1-0.4.11.jar"
+url = "https://cdn.modrinth.com/data/PYjpoAys/versions/FOEkFTgl/ubesdelight-forge-1.20.1-0.4.15.jar"
 hash-format = "sha512"
-hash = "bc73a3e49f3a4c2ea3b130d6dd62d6517135ed0fa99bda862dae11bfdede440eee909affe037cc0d0558ee972063de1baeb9d46344ce2925d18589734a3d4839"
+hash = "585adb0a63de8649519383bc09b0bfe962166479a360cfde1420459865625f20a9d37e852848dfc355e1071a7a9ff6f361d6583f8a4778702315496342e265c5"
 
 [update]
 [update.modrinth]
 mod-id = "PYjpoAys"
-version = "4OwiKsvb"
+version = "FOEkFTgl"

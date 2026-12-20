@@ -98,7 +98,7 @@ metafile = true
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "d9aaa7b3743195f824f58b8a0e08eba34d94d26b65a808d617c8e18f3fbe13f2"
+hash = "a33759f99d4398462370e7387f4d1e455de7733ff159f1fe955898526ab3c694"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -359,7 +359,7 @@ metafile = true
 
 [[files]]
 file = "mods/delightful.pw.toml"
-hash = "c79e3a922498c4dbbecfa90c81534faf102ca9285bea9f10aef43b5994780739"
+hash = "62036383b574be8e271fb98cdd17aef1253542b694c5fee3805458b924db62b3"
 metafile = true
 
 [[files]]
@@ -394,7 +394,7 @@ metafile = true
 
 [[files]]
 file = "mods/enders-delight.pw.toml"
-hash = "fa850261b29dc5a7668db0b23c5d23a3f7034097124240289fa7bc805fbc1b5e"
+hash = "de429f6a0092f10fe7fc8464eca8242b8ca6f6a46ea3ea0cc16ddda20386133a"
 metafile = true
 
 [[files]]
@@ -439,7 +439,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "a02b72ee2511b1b0c34df97c841b4fe1e1c7033d0b411328371a426c97fe5d42"
+hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
 metafile = true
 
 [[files]]
@@ -489,7 +489,7 @@ metafile = true
 
 [[files]]
 file = "mods/hearth-and-harvest.pw.toml"
-hash = "30ac065fb7f776badf9032eb21c57dca98b9214b5c8b8db4ea83b296e82444f2"
+hash = "90def33e7e9201ba5fc591515386f67f94a20efa62dc3f52ef6a1f84ceded427"
 metafile = true
 
 [[files]]
@@ -529,7 +529,7 @@ metafile = true
 
 [[files]]
 file = "mods/jadens-nether-expansion-delight.pw.toml"
-hash = "dff9d95296b551552a6aa2d62cf8597562ebc68898d3a2ea4e614687a93ca520"
+hash = "38fd02e19c9175f0b3d25d5ff092e46cd1dad598a39b7003bcad97047c92be66"
 metafile = true
 
 [[files]]
@@ -594,7 +594,7 @@ metafile = true
 
 [[files]]
 file = "mods/miners-delight.pw.toml"
-hash = "67a9681bb1944cb09e596d30905be4ab72f5478b5abaa67a45737a51824ae648"
+hash = "185181696784145e9c815ba1d682f0b95d785d119c1e835708382e5c32843f82"
 metafile = true
 
 [[files]]
@@ -614,7 +614,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-sniffer-flowers.pw.toml"
-hash = "ed27bbe8f156b1c5438f259cb0f4d628430de97493819196d6e7101bd23003ff"
+hash = "55b1837b41bc5d69c6d91989214b1816a1c068adfb50fee77064125d83209eaf"
 metafile = true
 
 [[files]]
@@ -624,7 +624,7 @@ metafile = true
 
 [[files]]
 file = "mods/my-nethers-delight.pw.toml"
-hash = "019b1fc9ddc90219203532bf68538e1f1b2487599c6c9b9a3a074df0abd66b48"
+hash = "250e7da18fa48c84c4dd0d663ffb66d3c3d57865c96e1cc6f14c0b901bc2a571"
 metafile = true
 
 [[files]]
@@ -759,7 +759,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "c7d72b03dbad26ff31f40aa4e655c8876e3b2d2e9676e7096b4c42d57bfbee08"
+hash = "f4770c505339adcf699f86db5aa9828835b95352fb3ee765cd5aa727677af575"
 metafile = true
 
 [[files]]
@@ -844,12 +844,12 @@ metafile = true
 
 [[files]]
 file = "mods/trailtales-delight.pw.toml"
-hash = "f07a1d310efabcb31760078a6ca2a39c0346085bf5fe091c90607a5f15d7db4c"
+hash = "37428205bbf0ca48b9b59ce9a3eb998b02f75f1443b7034887012ca1365b9bfc"
 metafile = true
 
 [[files]]
 file = "mods/ubes-delight.pw.toml"
-hash = "d4d5d4840e16c21b6f85495c1b8b45cfb70d4cac8fe73d3a55b99841dd774ebd"
+hash = "6122d0dd009eab8c26f5c36880c50112f7b5c84d0ae3a025610875fda202ba66"
 metafile = true
 
 [[files]]
@@ -859,7 +859,7 @@ metafile = true
 
 [[files]]
 file = "mods/variants-and-ventures.pw.toml"
-hash = "a6bfbcc4b791e7854ad42025e2f03b94a531ee2bd892e06949e677b82c4d2af9"
+hash = "8a6ed1eff58a4b01d196877d9d4dabf54e8b8c184bc45efb5767c5ca40831543"
 metafile = true
 
 [[files]]
