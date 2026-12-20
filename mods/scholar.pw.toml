@@ -1,0 +1,13 @@
+name = "Scholar"
+filename = "scholar-1.20.1-1.2.11-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fX4dIQCo/versions/BDMWiEtA/scholar-1.20.1-1.2.11-forge.jar"
+hash-format = "sha512"
+hash = "b10674c7a8852f74dc776a26fb872c8a429148e4863f3efcdb2eebaf30b26cf1d5ff308eda52697053720ce0c855e7221f6ab62799f1cc8e6bb80b5bf60c3ea3"
+
+[update]
+[update.modrinth]
+mod-id = "fX4dIQCo"
+version = "BDMWiEtA"

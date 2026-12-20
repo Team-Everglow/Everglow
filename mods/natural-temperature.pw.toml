@@ -1,0 +1,13 @@
+name = "Natural Temperature"
+filename = "naturaltemperature-1.2.6-FORGE-MC-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QZt2fevq/versions/4KJpaYx2/naturaltemperature-1.2.6-FORGE-MC-1.20.1.jar"
+hash-format = "sha512"
+hash = "bc0a3f4a223d285656e40f6f3f5d4c286243cf4ccfc4c4643a2ccc327735580e77a2bc30478a6effbec2e1cf981fbd1d4ff9c9888606b7af36c4992bbf604ef3"
+
+[update]
+[update.modrinth]
+mod-id = "QZt2fevq"
+version = "4KJpaYx2"

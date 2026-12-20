@@ -718,6 +718,11 @@ hash = "18dd7569d55901ea85ac08a35cf18097719703540ec8e587a1b14ea7275c99e0"
 metafile = true
 
 [[files]]
+file = "mods/platform.pw.toml"
+hash = "aebf3d7fed25e793559c3b5152dcbf329d89333e32918685d174ab7e44b8f33f"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "4dd7038889da90e145f9d074bec64a61aaae12dc57c875aa7ad99b8b2e07979b"
 metafile = true
@@ -735,6 +740,11 @@ metafile = true
 [[files]]
 file = "mods/radium.pw.toml"
 hash = "ae4d739bbdb025651a884093de72addac0865525b39e603fb575031a59987763"
+metafile = true
+
+[[files]]
+file = "mods/respiteful.pw.toml"
+hash = "0e67c339267993f7268dc30436aa74244575e5cad1181850fc88a66669e7a33a"
 metafile = true
 
 [[files]]
@@ -765,6 +775,11 @@ metafile = true
 [[files]]
 file = "mods/ryoamiclights.pw.toml"
 hash = "eb3e0a0e6ce67ec6164900d16a1ad9a6b72b5a3dcae42ef66a5ba2b75f8ececc"
+metafile = true
+
+[[files]]
+file = "mods/scholar.pw.toml"
+hash = "7ab47135870e1d611f8aed53abc74d0ce1e54bfd5527f4cf938ee6df722647f3"
 metafile = true
 
 [[files]]
@@ -858,8 +873,18 @@ hash = "909482378bf0ed15645bcbba896daf9e83b7ef4e100bc44d6d3a34090f13578f"
 metafile = true
 
 [[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "2b77a327d048ef40db95a67de21e88e2ef3622a22e994173a95232dee058d6b3"
+metafile = true
+
+[[files]]
 file = "mods/variants-and-ventures.pw.toml"
 hash = "a6bfbcc4b791e7854ad42025e2f03b94a531ee2bd892e06949e677b82c4d2af9"
+metafile = true
+
+[[files]]
+file = "mods/vb-compat.pw.toml"
+hash = "4c4d41339660dee5ccb70c41434316c1a3a731a9adfa0d0bc8b924f8d3e25ed2"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Respiteful"
+filename = "respiteful-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Df7RucLK/versions/Tyb0NGQX/respiteful-1.4.2.jar"
+hash-format = "sha512"
+hash = "d71949431d7ac319a1f0053537143aee8cbf4858865b0f80b56e163e567bcbf01fc777077ab8cce0407f9cf7c05c8607ffa4744d9afacce4f9860b74d226ff89"
+
+[update]
+[update.modrinth]
+mod-id = "Df7RucLK"
+version = "Tyb0NGQX"
