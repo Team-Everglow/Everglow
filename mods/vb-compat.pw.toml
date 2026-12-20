@@ -1,0 +1,13 @@
+name = "Vanilla Backport Compat"
+filename = "vb-compat-2.4-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jcYHXHwz/versions/BLoAstCF/vb-compat-2.4-1.20.1.jar"
+hash-format = "sha512"
+hash = "7694720bf914988bbce973aa46f94d2ec7c452d0e60e41b564567bbd133e9b387e95687f5fbd9e63f2977ecf73ef25de5fccc758edc5256e7c384412f85d1d4b"
+
+[update]
+[update.modrinth]
+mod-id = "jcYHXHwz"
+version = "BLoAstCF"
