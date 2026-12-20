@@ -98,7 +98,7 @@ metafile = true
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "d9aaa7b3743195f824f58b8a0e08eba34d94d26b65a808d617c8e18f3fbe13f2"
+hash = "a33759f99d4398462370e7387f4d1e455de7733ff159f1fe955898526ab3c694"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -439,7 +439,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "a02b72ee2511b1b0c34df97c841b4fe1e1c7033d0b411328371a426c97fe5d42"
+hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
 metafile = true
 
 [[files]]
@@ -529,7 +529,7 @@ metafile = true
 
 [[files]]
 file = "mods/jadens-nether-expansion-delight.pw.toml"
-hash = "dff9d95296b551552a6aa2d62cf8597562ebc68898d3a2ea4e614687a93ca520"
+hash = "38fd02e19c9175f0b3d25d5ff092e46cd1dad598a39b7003bcad97047c92be66"
 metafile = true
 
 [[files]]
@@ -594,7 +594,7 @@ metafile = true
 
 [[files]]
 file = "mods/miners-delight.pw.toml"
-hash = "67a9681bb1944cb09e596d30905be4ab72f5478b5abaa67a45737a51824ae648"
+hash = "185181696784145e9c815ba1d682f0b95d785d119c1e835708382e5c32843f82"
 metafile = true
 
 [[files]]
@@ -614,7 +614,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-sniffer-flowers.pw.toml"
-hash = "ed27bbe8f156b1c5438f259cb0f4d628430de97493819196d6e7101bd23003ff"
+hash = "55b1837b41bc5d69c6d91989214b1816a1c068adfb50fee77064125d83209eaf"
 metafile = true
 
 [[files]]
@@ -855,11 +855,6 @@ metafile = true
 [[files]]
 file = "mods/upgrade-aquatic.pw.toml"
 hash = "909482378bf0ed15645bcbba896daf9e83b7ef4e100bc44d6d3a34090f13578f"
-metafile = true
-
-[[files]]
-file = "mods/variants-and-ventures.pw.toml"
-hash = "a6bfbcc4b791e7854ad42025e2f03b94a531ee2bd892e06949e677b82c4d2af9"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Jaden's Nether Expansion Delight"
-filename = "jadensnetherexpansiondelight-1.20.1-1.0.4-forge.jar"
+filename = "jadensnetherexpansiondelight-1.20.1-1.0.4a-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pYHupcoN/versions/Nq5OQwhq/jadensnetherexpansiondelight-1.20.1-1.0.4-forge.jar"
+url = "https://cdn.modrinth.com/data/pYHupcoN/versions/oLvr2ZwN/jadensnetherexpansiondelight-1.20.1-1.0.4a-forge.jar"
 hash-format = "sha512"
-hash = "e0bde019402204e8bc203c6182f875f5536df69112bc9c525db2a8e8150ca074bcb5d8cb093ffe56d9179ed27560f9e42a8a9bbdfb4582da66fcd52e283c53bc"
+hash = "3ab686895a8f4f0045453ba22509f8acff833a31bbc7e7f4a4bfca3d36ea5003af80c11f724c2bc4a358f40529ac6e2ae16a35d40e8be1a15fc8d08ed6a16e80"
 
 [update]
 [update.modrinth]
 mod-id = "pYHupcoN"
-version = "Nq5OQwhq"
+version = "oLvr2ZwN"
