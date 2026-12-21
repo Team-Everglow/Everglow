@@ -1,13 +1,13 @@
 name = "Jade 🔍"
-filename = "Jade-1.20.1-Forge-11.13.2.jar"
+filename = "Jade-1.20.1-Forge-11.13.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/LecuGude/Jade-1.20.1-Forge-11.13.2.jar"
+url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/Fsg63VLw/Jade-1.20.1-Forge-11.13.4.jar"
 hash-format = "sha512"
-hash = "612c7535d28ae0cb336f31b790770b3dcb5173d496fb74eabcb28d06e3b88e72733128060cefc4ae4147cce528a8e8c09688a36d8f9e11dbf77e93d89b743560"
+hash = "61411362ec1d9881bcc5ce23f69752c7531a41a34c5897e4859e6e1314057c93016d10c965c43a125980ac9c777234cbe2ffe8c1d437531dbc1b485983a98567"
 
 [update]
 [update.modrinth]
 mod-id = "nvQzSEkH"
-version = "LecuGude"
+version = "Fsg63VLw"

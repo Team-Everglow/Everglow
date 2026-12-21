@@ -1,13 +1,13 @@
 name = "Simple Musket"
-filename = "simplemusket-forge-1.20.1-1.9.2.jar"
+filename = "simplemusket-forge-1.20.1-1.11.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iqZQWhrH/versions/UqTiIPUz/simplemusket-forge-1.20.1-1.9.2.jar"
+url = "https://cdn.modrinth.com/data/iqZQWhrH/versions/JLRrfESC/simplemusket-forge-1.20.1-1.11.0.jar"
 hash-format = "sha512"
-hash = "6fcb51927302f5f4a5c0e73701f6143220841874581d275595c95d113cf70b1807da64c1d707f7f1051ae2c2d6e0368aec57afbb93915ca85933a3c0e4edc27e"
+hash = "e9b57bbe4e8925ee540164469ae9dfd5ddb4ededfab90eb4284f3a44b0a2636404468bd2d94b1b40f44e9cd140c48eea3bb7792959cbe202eb27f5ed8569f966"
 
 [update]
 [update.modrinth]
 mod-id = "iqZQWhrH"
-version = "UqTiIPUz"
+version = "JLRrfESC"
