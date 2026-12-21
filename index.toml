@@ -598,6 +598,11 @@ hash = "1f345a51ab8aeee58612ddf5fa844afae27338acfdcabcfda56383b5b7c848ea"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "43a2cc3f06021f7a1862e9ef5be384bb39abec748e62c0d6d918dc80bdb04d12"
+metafile = true
+
+[[files]]
 file = "mods/miners-delight.pw.toml"
 hash = "185181696784145e9c815ba1d682f0b95d785d119c1e835708382e5c32843f82"
 metafile = true
@@ -770,11 +775,6 @@ metafile = true
 [[files]]
 file = "mods/rrls.pw.toml"
 hash = "35c4484a3bd6b9055f3f944ed8bdc27fb8c62a385277b9e7f89fd19bccfa4191"
-metafile = true
-
-[[files]]
-file = "mods/rubidium-extra.pw.toml"
-hash = "817b4a47826bd99c69957fe07131d5704984f89fec96287cdc20c6fbe46100cf"
 metafile = true
 
 [[files]]
