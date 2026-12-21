@@ -34,7 +34,7 @@ hash = "756866e9e541624caa6840a7467249f85113d4df2a4cbcc0483d343dd8c08b98"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "91519d3ec89a2fbb3eac831bb4ea6df69955826f6ad630cfd6735d842536d427"
+hash = "66977ac2c3df0cda23cde70c1de79bc40a1f886aa96365bd17b563faa2c7a9c2"
 
 [[files]]
 file = "config/map_atlases-common.toml"
@@ -145,6 +145,10 @@ file = "kubejs/server_scripts/cheese_substitutes.js"
 hash = "a3c4ef5bac71c6baa71a2ccf5cb276f51b3c86d8ba2506484eeadce8bd707bea"
 
 [[files]]
+file = "kubejs/server_scripts/copper_gear_compat.js"
+hash = "16138902331a72231a4cdda9f1b59c865042d20269cbe28f4fa885ae21dbeded"
+
+[[files]]
 file = "kubejs/server_scripts/fd_addons_recipes.js"
 hash = "7aef6eb906654b559d30fc573d07dee0f565b00b570883ecab95dd739a935829"
 
@@ -243,6 +247,11 @@ metafile = true
 [[files]]
 file = "mods/berry-good.pw.toml"
 hash = "c410ef1d053db4fc3fccde5331fa3ebac561e0e2f6f4babe9110b9c322fbc95a"
+metafile = true
+
+[[files]]
+file = "mods/better-copper-armor-and-tools.pw.toml"
+hash = "7cfe2d1deff63f0e1a329e3180552690b515837402ebcadcdcf954b3b8b81988"
 metafile = true
 
 [[files]]
