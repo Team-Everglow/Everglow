@@ -6,11 +6,11 @@ hash = "60fd6a58d54d9fe2be3de5b64a52489b4f60c716e022aca0868a6593124a2982"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
-hash = "e5f8f5743c23e6c1e569070d720f91e66495e8da03550a0d37d9a07c6d543014"
+hash = "13a11f20b305f6f975ebc35802d87c7bf22a04dc79464e41089823603b76a227"
 
 [[files]]
 file = "config/farmersdelight-common.toml"
-hash = "d772718d9f190247a371b2adbff9abeaaf1513a2e3b6e79a1b52e259a891d356"
+hash = "b9245c311a4d653e8583cda77cf87a7c5256db9f27d9d338d8e7a1d152118a11"
 
 [[files]]
 file = "config/item_obliterator.json5"
@@ -124,7 +124,7 @@ hash = "5f4f35728584f9f542a7f4d9be1376b1ee1d29b3eccb681cee0f936e963af599"
 
 [[files]]
 file = "kubejs/README.txt"
-hash = "050df4dac58ebda30a898e6c65e91cc4f4e15bcd7c2a19b58ab1c05082e36556"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/bedframe.png"
@@ -132,15 +132,15 @@ hash = "42b4da8f8a7dab7876faa0935c8ff9a2f671c8adaa5a6e0607a9d705ba8da5c6"
 
 [[files]]
 file = "kubejs/client_scripts/example.js"
-hash = "c7dca50ca8a08c8ff35fc52c133cdf3563f9faa283db67dfaf17e7569929060f"
+hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
 
 [[files]]
 file = "kubejs/config/client.properties"
-hash = "af35569fd1747f3e6bb048568651732d1649eb7e53e9d0a5d4e59f14f97fa9f9"
+hash = "18aecc2a4f25cfcefb05bf6b3bc81f03641c46006461ea19b9be0417c2d36d29"
 
 [[files]]
 file = "kubejs/config/common.properties"
-hash = "14f796d10027ee1e6da08cd6aa64e6aabd4fccb088006f69996ce33c27b36aeb"
+hash = "a860446ff53f57cb1b0e4d48c7f50427ad843117fd682f9afa54201d8d47c517"
 
 [[files]]
 file = "kubejs/server_scripts/bed_recipes.js"
@@ -156,7 +156,7 @@ hash = "21262e5d2e4a51bd884aefd01370bdc56fa67aa156998ffb5985d3a1a6a1175c"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
-hash = "85f40a37d0ca64308dbea2680b292369a8219c1539d614c1ccff23c773fc574f"
+hash = "17105a2b0a8cb92ea1817981a92182e6b9ff5af20922d16eb2ae75689b24ef3e"
 
 [[files]]
 file = "kubejs/server_scripts/rope_uses.js"
@@ -176,7 +176,7 @@ hash = "ca92ec2ce31fce60916797ae65e4bf880c028e61656de4e874bb467982a8509f"
 
 [[files]]
 file = "kubejs/startup_scripts/bedframe_item_registry.js"
-hash = "2b34e6f443966e61001fb8b6ae4178ef6c2e2a00d8630ca51f302f3b5a0eb924"
+hash = "3f0a68432e3e9c0ba17cfc7739e8d977682290a799c7ca1914032b9bf67baa49"
 
 [[files]]
 file = "licenses/Forgery"
@@ -562,6 +562,11 @@ hash = "99bea71046529d65463fc12acb505ab363c91133ebbcc1d976e49a5d33150702"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "3c49abb807e720c647591d5608a00a2349e3b4522736cb094b36c0229781d1f1"
+metafile = true
+
+[[files]]
 file = "mods/lodestonelib.pw.toml"
 hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
 metafile = true
@@ -609,6 +614,11 @@ metafile = true
 [[files]]
 file = "mods/necronomicon.pw.toml"
 hash = "f4e01222594116f7ebe3bd3908ae066550172eafb9a1ef383b277be569c38e45"
+metafile = true
+
+[[files]]
+file = "mods/nexuslib.pw.toml"
+hash = "e24020e34416dcfc9ccb39d2a221f3b122289a7baea8c858cbffcbf0ed663992"
 metafile = true
 
 [[files]]
@@ -804,6 +814,11 @@ metafile = true
 [[files]]
 file = "mods/stone-zone.pw.toml"
 hash = "896b8502bc5b521223d4935c364ee65b5023ac18e2041c0c93b26428c4d87499"
+metafile = true
+
+[[files]]
+file = "mods/subterrous.pw.toml"
+hash = "e5e9d731d240f762949217684603c41e21a5ce579d8908de425a12ce5f06ccc4"
 metafile = true
 
 [[files]]
