@@ -1,13 +1,13 @@
 name = "Simple Voice Chat"
-filename = "voicechat-forge-1.20.1-2.6.16.jar"
+filename = "voicechat-forge-1.20.1-2.6.28.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/3vK57tXe/voicechat-forge-1.20.1-2.6.16.jar"
+url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/mAMFHnLd/voicechat-forge-1.20.1-2.6.28.jar"
 hash-format = "sha512"
-hash = "52033577fdb4d133a23439f9cb5dc445ca6846609b55fd9a6aaffea5c92608716c20d2d0b4bf4d7e46b312774e708ea8d1a1a49771e00e6ca15b03046d7ec925"
+hash = "a4559a194b00bb9847341af7a3586bf0d14a2e273160eb954d5ca88cea8a87bcb1459a2934efd0eae9f3ee73cac97eebf23e8a61bf4becb3a7011ff2c12cdc47"
 
 [update]
 [update.modrinth]
 mod-id = "9eGKb6K1"
-version = "3vK57tXe"
+version = "mAMFHnLd"

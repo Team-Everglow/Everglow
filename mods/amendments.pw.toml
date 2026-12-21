@@ -1,13 +1,13 @@
 name = "Amendments"
-filename = "amendments-1.20-2.2.5.jar"
+filename = "amendments-1.20-2.2.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6iTJugQR/versions/73W8UHX3/amendments-1.20-2.2.5.jar"
+url = "https://cdn.modrinth.com/data/6iTJugQR/versions/nJORWvdh/amendments-1.20-2.2.6.jar"
 hash-format = "sha512"
-hash = "7f1ebaefc4d71e523e92acd5e7b255695c7248695f9c89c393527146128c2780c4cdc079e3982485309dbf2a093dedd0a42177bed8242b641fd77692f211ef34"
+hash = "7d35e27c65d721011cf9d1b42e37630e4bb8eddf87da4d4344ecb1cc86596ae8f7fb8c942a327c7af0f2c4d1d8a6f77ea55a93d8731295cef837e55a8bdb8503"
 
 [update]
 [update.modrinth]
 mod-id = "6iTJugQR"
-version = "73W8UHX3"
+version = "nJORWvdh"

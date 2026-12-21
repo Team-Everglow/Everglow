@@ -1,13 +1,13 @@
 name = "Nyf's Spiders"
-filename = "nyfsspiders-Forge-1.20.1-3.0.1.jar"
+filename = "nyfsspiders-Forge-1.20.1-3.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dOGM7ccu/versions/INtO3mib/nyfsspiders-Forge-1.20.1-3.0.1.jar"
+url = "https://cdn.modrinth.com/data/dOGM7ccu/versions/GeT9s6R6/nyfsspiders-Forge-1.20.1-3.0.2.jar"
 hash-format = "sha512"
-hash = "8215710a2f6229189ee6cb914b7e9add96c91bf1a25539e105f84d8b258fb01893f8213650272603b0e17ec24aa054386aba2a7b2d837ecaf5a2fc2a66bd4ef2"
+hash = "2a9e4b1c7616f5f021f6f6c9699b33b19800d1e725b81c75589890922feaa9736de2654dc3cbe62fafa6a601cd12451b638cf2e748f271fd0cc21eecfbca0918"
 
 [update]
 [update.modrinth]
 mod-id = "dOGM7ccu"
-version = "INtO3mib"
+version = "GeT9s6R6"

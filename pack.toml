@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fc49ee2ec07d852dd8a51f35310aa0e3fce88b0bf910ed33cfb18727502edd8e"
+hash = "9cfdfdb91d89bd7c81e8669b93cf30e006d2e6ead04cc65b63c08c756d2f372c"
 
 [versions]
 forge = "47.4.20"
