@@ -9,6 +9,10 @@ file = "config/chloride-client.json"
 hash = "60fd6a58d54d9fe2be3de5b64a52489b4f60c716e022aca0868a6593124a2982"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "6992f4d79401d79060665a4095fe4bddfc3201b149de0568d7768c8fd3bc11aa"
+
+[[files]]
 file = "config/domestication-innovation.toml"
 hash = "13a5736de87f5a4b61bb650fa0271c829154cfab0f4edd3c7710bcb877f73338"
 
@@ -35,6 +39,10 @@ hash = "91519d3ec89a2fbb3eac831bb4ea6df69955826f6ad630cfd6735d842536d427"
 [[files]]
 file = "config/map_atlases-common.toml"
 hash = "3eb6b1891bd66c397ffad7edb2270172a92f3dc4036a6f5b6fc3773d98687fdd"
+
+[[files]]
+file = "config/naturaltemperature-common.toml"
+hash = "89d82870c6881a82c00f06875ac54c332dee9bc8bc8a679eb1e3a0f167e23a43"
 
 [[files]]
 file = "config/paxi/resourcepacks/banner-pattern-clarity.pw.toml"
@@ -355,6 +363,11 @@ metafile = true
 [[files]]
 file = "mods/cut-through.pw.toml"
 hash = "b64e0bcd7299d5f773d7e7937d141c1c55803a3077de6f242db972853b11990b"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "6311134242af3f639923e825caea40821c7e7ee7caadf4105234f5d7fa44ec8b"
 metafile = true
 
 [[files]]

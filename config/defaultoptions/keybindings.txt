@@ -1,0 +1,4 @@
+key_quark.keybind.change_hotbar:key.keyboard.z
+key_key.personality.sit:key.keyboard.x
+key_key.ok_zoomer.zoom:key.keyboard.c
+key_key.personality.crawl:key.keyboard.left.alt
