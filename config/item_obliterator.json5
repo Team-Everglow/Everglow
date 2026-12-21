@@ -35,7 +35,12 @@
     "hearthandharvest:tree_tapper",
     "hearthandharvest:universal_feed",
     "hearthandharvest:cherry"
+    "hearthandharvest:tree_tapper",
+    "hearthandharvest:universal_feed",
+    "hearthandharvest:cherry",
+    "!caverns_and_chasms:(waxed_)?(exposed_|weathered_|oxidized_)?copper_(helmet|chestplate|leggings|boots|sword|pickaxe|axe|shovel|hoe)$"
   ],
+  
   // -----------------------------------------------------------
   // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
   // Use with caution! This is a very expensive operation and can cause lag if you have a lot of items blacklisted.
