@@ -1,13 +1,13 @@
 name = "Kiwi 🥝"
-filename = "Kiwi-1.20.1-Forge-11.10.1.jar"
+filename = "Kiwi-1.20.1-Forge-11.10.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/wicX5vj2/Kiwi-1.20.1-Forge-11.10.1.jar"
+url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/NSxwah05/Kiwi-1.20.1-Forge-11.10.3.jar"
 hash-format = "sha512"
-hash = "52cce3c9089dca00df16ba894ded881034e1d5af256bb415719321d081807abde6dbe78b0b4f2b4aa5ee2f3ec0127d0383113e23230f3b0b38d6d707c0ecae2a"
+hash = "95357497d6042c6c1d33b222da06ada6eb03b78004720d0610cd82dc83e6f0a23bca2a87ba8c1a02b1de323e8235b94cb2107b5e3c04150fbb4760521173cdfc"
 
 [update]
 [update.modrinth]
 mod-id = "ufdDoWPd"
-version = "wicX5vj2"
+version = "NSxwah05"

@@ -1,13 +1,13 @@
 name = "Map Atlases [Forge]"
-filename = "map_atlases-1.20-6.0.19.jar"
+filename = "map_atlases-1.20-6.0.20.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4hwXMFif/versions/gARPMvM2/map_atlases-1.20-6.0.19.jar"
+url = "https://cdn.modrinth.com/data/4hwXMFif/versions/Zcz2vXIl/map_atlases-1.20-6.0.20.jar"
 hash-format = "sha512"
-hash = "2b74487cd7e7df562e1e0f96f240437c7131fefe0a449dea4f52dcb52b283bba800f7d65f3a134e6d084af754fea1709524f002972c7118c0af12485794565cb"
+hash = "4a29ace459eae30d125714ccd9203740972f67641c9918e9a49b9d40fad53fd68c8822ee749a442019b16899947ba1b18154afa187ecd4e94f4ee365fa8cc5cb"
 
 [update]
 [update.modrinth]
 mod-id = "4hwXMFif"
-version = "gARPMvM2"
+version = "Zcz2vXIl"

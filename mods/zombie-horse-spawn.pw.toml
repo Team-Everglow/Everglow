@@ -1,13 +1,13 @@
 name = "Zombie Horse Spawn"
-filename = "zombiehorsespawn-1.20.1-5.2.jar"
+filename = "zombiehorsespawn-1.20.1-5.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/owDBGfRd/versions/dKV5HYJi/zombiehorsespawn-1.20.1-5.2.jar"
+url = "https://cdn.modrinth.com/data/owDBGfRd/versions/hNIG0n9T/zombiehorsespawn-1.20.1-5.6.jar"
 hash-format = "sha512"
-hash = "78f5c59715f91819719de35720151d5c8e9523c891b35f8665a027c925a2be088b84104652d9f49e92fe1c6906107ee51002fba23677497da3d415183854c56f"
+hash = "5202882d3f5126cf6686df67e80c23dbb99eab4170786cc0e97b966ec2584a9eee4c1692a574e6a417bdc4b2756d6a73de0845afc6541f9d8803edaf06e030e5"
 
 [update]
 [update.modrinth]
 mod-id = "owDBGfRd"
-version = "dKV5HYJi"
+version = "hNIG0n9T"

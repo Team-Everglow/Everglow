@@ -3,11 +3,11 @@ filename = "§3Fresh §bFlower Pots.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/CmEN0T1m/versions/8QUNaupx/%C2%A73Fresh%20%C2%A7bFlower%20Pots.zip"
+url = "https://cdn.modrinth.com/data/CmEN0T1m/versions/YEM2pUsf/%C2%A73Fresh%20%C2%A7bFlower%20Pots.zip"
 hash-format = "sha512"
-hash = "7548f249fab8caba76d18947620d54729a849107126f2de8a14c3ee31036aaa9dc8806d28968abf8544fe836fc6a15e3bd19bf2ef85eadd92da9ae94d961dc54"
+hash = "20f6b1d45f824fd5218bb9ab0798170de158e9d58f71b0ddf3fad1e7a22c90aca8d1f08c8d9a1f1e932754d619c0f9480d81ad4ba2c1746b7c832c241cd2e817"
 
 [update]
 [update.modrinth]
 mod-id = "CmEN0T1m"
-version = "8QUNaupx"
+version = "YEM2pUsf"

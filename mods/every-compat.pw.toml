@@ -1,13 +1,13 @@
 name = "Every Compat (Wood Good)"
-filename = "everycomp-1.20-2.9.20-forge.jar"
+filename = "everycomp-1.20-2.9.30-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eiktJyw1/versions/FcoqvoEO/everycomp-1.20-2.9.20-forge.jar"
+url = "https://cdn.modrinth.com/data/eiktJyw1/versions/Umhk0BTp/everycomp-1.20-2.9.30-forge.jar"
 hash-format = "sha512"
-hash = "c03950bb049cd0a53ce83ef92e685405f1ee3cfa16734b269c35ab9dd58d7e2e30cb4974e6f3dc9aa95dd60f0f892ed454b356aea69b6073af25e4338a812ec0"
+hash = "cb9fa949c3fcc08460ac582140feb4d788f841dfd793fd71b539bcd5b52215da1c867521fbcd3d09a6625c0475feeaea29c578954dc7503a29cfc9ed7b823293"
 
 [update]
 [update.modrinth]
 mod-id = "eiktJyw1"
-version = "FcoqvoEO"
+version = "Umhk0BTp"
