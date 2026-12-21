@@ -1,13 +1,13 @@
 name = "Chloride (Embeddium++/Sodium++)"
-filename = "chloride-FORGE-mc1.20.1-v1.7.5.jar"
+filename = "chloride-FORGE-mc1.20.1-v2.0.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yD9qW65f/versions/sKb384Nw/chloride-FORGE-mc1.20.1-v1.7.5.jar"
+url = "https://cdn.modrinth.com/data/yD9qW65f/versions/137Q4SqV/chloride-FORGE-mc1.20.1-v2.0.3.jar"
 hash-format = "sha512"
-hash = "c32608136e247055d26fd45bd1a86e6d424a22bc380b0fc5ea55c3322966ac033dca75679069bfe8e6b0322d5f3a676e5f2243f31f4d6ea0e1b846f1cf8d0732"
+hash = "7e08d425da2edcd4ae9c2b829029f5cce5e6fa10049f17f40ec3b076f0b675da4f6564048125c7354bb120db6169c91615fbcb185e813e9e0a3445502531c23a"
 
 [update]
 [update.modrinth]
 mod-id = "yD9qW65f"
-version = "sKb384Nw"
+version = "137Q4SqV"

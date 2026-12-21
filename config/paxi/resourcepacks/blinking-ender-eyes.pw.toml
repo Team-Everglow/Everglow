@@ -1,13 +1,13 @@
 name = "Blinking Ender Eyes"
-filename = "EnderEyes_26.1_v3.1.zip"
+filename = "EnderEyes_26.3_v3.1.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/6GgEjSHS/versions/l1gUhnhx/EnderEyes_26.1_v3.1.zip"
+url = "https://cdn.modrinth.com/data/6GgEjSHS/versions/cQpC4L24/EnderEyes_26.3_v3.1.zip"
 hash-format = "sha512"
-hash = "f78094580c26e87d504330c401c29ebf94609949b375aa2594094d54fc51285bab7333f9c40748147025999caf4d07a94f063a6a6a0b88d9587266518ef24940"
+hash = "1da342991bba29dfd068ab83b883576fed309f4ba19719cb47d391f2a145dea71df21bdc09f36b79721f98c9bc44cc6ccc1ea08371b8af355e0bb3e0cc76aaa3"
 
 [update]
 [update.modrinth]
 mod-id = "6GgEjSHS"
-version = "l1gUhnhx"
+version = "cQpC4L24"

@@ -1,13 +1,13 @@
 name = "Sully's Mod"
-filename = "sullysmod-3.2.1-beta-all.jar"
+filename = "sullysmod-3.3.1-beta-all.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vOm0vWW8/versions/B9yOFBhf/sullysmod-3.2.1-beta-all.jar"
+url = "https://cdn.modrinth.com/data/vOm0vWW8/versions/4KbZdaai/sullysmod-3.3.1-beta-all.jar"
 hash-format = "sha512"
-hash = "270d8797698e26cf99eedd176bf8bcf24326465b8bd2a61d95d8606de45b689094d377defdebfa7d9ca751799a7270bbe5f32456a18bd0a6df9785c8302f1398"
+hash = "3845aeac0a3da0c54350022d9cda40915a42056d1d30acf23f33219f58c3d2baa823a68af17800dcbdeccaf118839e824ff515905439401fb69453345e5d63d9"
 
 [update]
 [update.modrinth]
 mod-id = "vOm0vWW8"
-version = "B9yOFBhf"
+version = "4KbZdaai"
